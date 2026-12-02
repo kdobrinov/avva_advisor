@@ -90,10 +90,12 @@ tooling, not a second set of them.
 
 ## Other clients
 
-To find and consult models in the Claude app, Grok Build or another client that supports remote MCP, connect avva Advisor at `https://mcp.avva.chat/mcp-advisor`. Ask it to find a model for your decision. Public catalog models use their ordinary slug and work in a fresh conversation.
+To find and consult models from a client that supports remote MCP, connect avva Advisor at `https://mcp.avva.chat/mcp-advisor`. Ask it to find a model for your decision. Public catalog models use their ordinary slug and work in a fresh conversation.
+
+In Grok on the web, choose **New Connector → Custom** and enter the MCP address. Grok Business and Enterprise require a team admin to add the connector first. Grok Build uses its own MCP settings. [Open Grok connectors](https://grok.com/connectors) · [Team connector management](https://docs.grok.com/grok/connector-management) · [Grok Build setup](https://docs.grok.com/build/agents-window/help/customization/mcp)
 
 For manual setup with a single model, open its page on [avva](https://avva.chat),
-choose your app, and follow its steps to add the MCP address manually. For a private workspace model in the Claude app or Grok Build, save the member key in that connection’s configuration. To build
+choose your app, and follow its steps to add the MCP address manually. The guides distinguish Grok and Grok Build, Claude and Claude Code, and ChatGPT and Codex. For a private workspace model in the Claude app or Grok Build, save the member key in that connection’s configuration. To build
 a model, use the connection instructions in [Studio](https://avva.chat/studio).
 
 Grok Build and plain CLAUDE.md / AGENTS.md setups take the standing note printed
