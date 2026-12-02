@@ -7,9 +7,9 @@ your agent consults before it answers.
 ## In ChatGPT
 
 - [Open avva Advisor](https://chatgpt.com/plugins/plugin_asdk_app_6afccab408388191be1d6cc5c71eabae?search=avva) to find a public Decision Model. Describe your decision, choose a model, then ask what its closest cases suggest. During beta, every public model in the catalog is available in full, including in a new chat.
-- [Open avva Studio](https://chatgpt.com/plugins/plugin_asdk_app_6ae9d44fdc2881918104b802780b6f78?search=avva) to build a model from your own decisions. Choose the material it may use and review the decisions before sending them to avva.
+- [Open avva Studio](https://chatgpt.com/plugins/plugin_asdk_app_6ae9d44fdc2881918104b802780b6f78?search=avva) to build a draft from your own decisions. Choose the material it may use and review the decisions before sending them to avva. Follow the returned link to review the draft on avva, choose who can consult it, and confirm publication when ready.
 
-For a private workspace model, or a full reading of a link-only model, give Advisor the model link from avva. If approval is needed, open the link in its reply, approve the named model and return to the same chat. A browser approval is valid there for up to 30 days. A new conversation may need another approval. For repeat access in new ChatGPT chats, create a custom connection if your workspace allows it. Open [ChatGPT Plugins](https://chatgpt.com/plugins), select **+ → Add custom MCP server**, enter `https://mcp.avva.chat/mcp-advisor` and choose **OAuth**. Sign in on avva and approve. Select that custom connection in each new chat. It can use the approved account for up to 30 days. The directory plugin keeps its own separate connection.
+For a private workspace model, or a full reading of a link-only model, give Advisor the model link from avva. If approval is needed, open the link in its reply, approve the named model and return to the same chat. A browser approval is valid there for up to 30 days. A new conversation may need another approval. Private workspace models require current permission. For repeat access in new ChatGPT chats, create a custom connection if your workspace allows it. Open [ChatGPT Plugins](https://chatgpt.com/plugins), select **+ → Add custom MCP server**, enter `https://mcp.avva.chat/mcp-advisor` and choose **OAuth**. Sign in on avva and approve. Select that custom connection in each new chat. It can use the approved account for up to 30 days. The directory plugin keeps its own separate connection.
 
 Public models allow 300 requests a day, per model per network. Without a key, unlisted models allow 40 requests a day, per model. Authorized restricted models allow 1,000 requests a day, per model.
 
@@ -90,13 +90,15 @@ tooling, not a second set of them.
 
 ## Other clients
 
-To find and consult models in the Claude app, Cursor or another client that supports remote MCP, connect avva Advisor at `https://mcp.avva.chat/mcp-advisor`. Ask it to find a model for your decision. Public catalog models use their ordinary slug and work in a fresh conversation.
+To find and consult models from a client that supports remote MCP, connect avva Advisor at `https://mcp.avva.chat/mcp-advisor`. Ask it to find a model for your decision. Public catalog models use their ordinary slug and work in a fresh conversation.
+
+In Grok on the web, choose **New Connector → Custom** and enter the MCP address. Grok Business and Enterprise require a team admin to add the connector first. Grok Build uses its own MCP settings. [Open Grok connectors](https://grok.com/connectors) · [Team connector management](https://docs.grok.com/grok/connector-management) · [Grok Build setup](https://docs.grok.com/build/agents-window/help/customization/mcp)
 
 For manual setup with a single model, open its page on [avva](https://avva.chat),
-choose your app, and follow its steps to add the MCP address manually. For a private workspace model in the Claude app or Cursor, save the member key in that connection’s configuration. To build
+choose your app, and follow its steps to add the MCP address manually. The guides distinguish Grok and Grok Build, Claude and Claude Code, and ChatGPT and Codex. For a private workspace model in the Claude app or Grok Build, save the member key in that connection’s configuration. To build
 a model, use the connection instructions in [Studio](https://avva.chat/studio).
 
-Cursor and plain CLAUDE.md / AGENTS.md setups take the standing note printed
+Grok Build and plain CLAUDE.md / AGENTS.md setups take the standing note printed
 on every expert's page — same cadence, pasted rather than installed.
 
 ## The cadence it installs
