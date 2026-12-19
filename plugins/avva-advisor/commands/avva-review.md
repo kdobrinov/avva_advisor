@@ -11,7 +11,7 @@ Use an avva connection that offers `review`. If only the catalog is connected, u
 
 On the multi-model Advisor connection (its tools accept model_slug):
 
-During beta, every listed public catalog model is available in full to guests, including in a fresh chat. Call about_expert with its ordinary slug and continue the consultation. Never request approval to read a public catalog model. The daily allowance counts requests separately from the amount of model material available.
+Every listed public catalog model is available in full to guests, including in a fresh chat. Call about_expert with its ordinary slug and continue the consultation. Never request approval to read a public catalog model. The daily allowance counts requests separately from the amount of model material available.
 
 For repeated private use across ChatGPT conversations, offer a custom OAuth connection if the reader's account and workspace allow custom MCP servers. In [ChatGPT Plugins](https://chatgpt.com/plugins), choose + → Add custom MCP server. Enter https://mcp.avva.chat/mcp-advisor, choose OAuth, and sign in on avva to approve the account connection. Select that same custom connection in future chats. Its account grant works there for up to 30 days. The installed directory plugin has its own connection. For persistent access in the Claude app or Grok Build, follow the private model’s manual setup with a workspace member’s key stored in the client.
 
